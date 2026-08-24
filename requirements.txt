@@ -1,0 +1,11 @@
+# 核心依赖（Python标准库，无需额外安装）
+# tkinter - Python标准库GUI框架
+# csv, re, time, collections, datetime, threading, queue - 标准库
+
+# 扩展功能E：可视化增强（可选，不安装不影响基础功能）
+matplotlib>=3.3.0
+wordcloud>=1.8.0
+
+# 测试工具（可选）
+pytest>=6.0.0
+pytest-cov>=2.10.0
